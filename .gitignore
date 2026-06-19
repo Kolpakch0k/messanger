@@ -1,0 +1,7 @@
+node_modules/
+.expo/
+dist/
+npm-debug.*
+ios/
+android/
+.DS_Store
