@@ -1,7 +1,3 @@
-/**
- * App.js
- * Root with React Navigation stack.
- */
 import 'react-native-gesture-handler';
 import React from 'react';
 import { StatusBar } from 'expo-status-bar';
